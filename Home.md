@@ -1,6 +1,8 @@
 #MSController Wiki
 ----------------------------
-The MSController currently support Microsoft Excel and Outlook - not sure what other applications if any could be supported in the future.  
+The MSController is a small C# library that reduces boilerplate code needed to interact with the Microsoft.Interop libraries.   
+
+Currently supports Microsoft Excel and Outlook - not sure what other applications if any could be supported in the future.  
 See below for some short example code snippets or look at the other pages for more in depth examples.
 
 ###ExcelHandler
