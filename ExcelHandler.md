@@ -2,7 +2,7 @@
 The ExcelHandler can interact with Microsoft Excel in a number of ways such as creating spreadsheets, reading and writing data and creating, deleting and renaming worksheets - and others to be added in the future.
 
 To use the ExcelHandler you must first create a new ExcelHandler object, open a spreadsheet, do your stuff and then finally close it.
-    
+    ```C#
     // The path to the spreadsheet
     string path = "C:\\Spreadsheet.xlsx";  
 
@@ -16,6 +16,7 @@ To use the ExcelHandler you must first create a new ExcelHandler object, open a 
     excelHandler.open(path, sheet);
     // Do your stuff
     excelHandler.close(save);
+```
 
 
 
